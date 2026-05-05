@@ -1,37 +1,37 @@
-<!-- HEADER WAVE -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sachin%20Sharma&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-</div>
 
-<!-- TYPING ANIMATION -->
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=7F7FD5&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Open+Source+Contributor;Software+Engineer+from+India" />
-</div>
+# Sachin Sharma's GitHub Stats
 
-<!-- BADGES -->
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=sachin-sharma&label=Profile%20Views&color=7F7FD5&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/sachin-sharma?style=for-the-badge&color=7F7FD5" />
-<img src="https://img.shields.io/github/stars/sachin-sharma?style=for-the-badge&color=7F7FD5" />
+<img src="https://github-readme-stats.vercel.app/api?username=sachin48812&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=a855f7&icon_color=a855f7&text_color=ffffff&bg_color=0d1117" />
+
 </div>
 
 ---
 
-## 🧑‍💻 About Me (YAML Style)
+<div align="center">
 
-```yaml
-name: Sachin Sharma
-role: Full Stack Developer | AI/ML Enthusiast
-location: Jaipur, India 🇮🇳
+## 📊 Contribution Overview
 
-about_me: >
-  Passionate software engineer focused on building scalable applications
-  and solving real-world problems using technology. Interested in AI,
-  IoT systems, and innovative engineering solutions.
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sachin48812&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" />
 
-currently_working_on: IoT-Based Predictive Monitoring System for Railways 🚆
-currently_learning: Data Structures & Algorithms + Java + AI Concepts
-fun_fact: I love building projects that can actually help society 🚀
+</div>
 
-contact:
-  email: your@email.com
+---
+
+<div align="center">
+
+## 🌐 Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin48812&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=ffffff&langs_count=8" />
+
+</div>
+
+---
+
+## 🖥️ Tech Stack ⚡
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED
